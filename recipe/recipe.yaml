@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.9.0
+  version: "0.10.0"
 
 package:
   name: hs-connectors
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/hs-connectors/hs_connectors-${{ version }}.tar.gz
-  sha256: 41a7d11507f83e9734428e71b1aa63b2dfc2ef59cb1232d95e7ad1f57fe8bce9
+  sha256: 0df50493ca8f61e7531f0c6c4ce1e0b3b1857b48fe766cec1e3b2728ecf05b10
 
 build:
   number: 0
